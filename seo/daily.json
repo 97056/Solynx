@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T14:02:58Z",
-  "date": "2026-12-07",
+  "generatedAt": "2026-12-08T14:48:55Z",
+  "date": "2026-12-08",
   "site": "https://solynx.in",
   "note": "Daily SEO keyword rotation and sitemap lastmod refresh for crawler freshness.",
   "pages": {
@@ -13,7 +13,6 @@
         "Solynx",
         "software engineering",
         "product design",
-        "AI solutions",
         "digital transformation",
         "custom software",
         "e-commerce development",
@@ -22,7 +21,8 @@
         "software development company",
         "web development",
         "mobile app development",
-        "UI UX design"
+        "UI UX design",
+        "AI solutions"
       ]
     },
     "about.html": {
@@ -33,16 +33,16 @@
         "technology studio",
         "software engineering team",
         "digital product studio",
-        "software development company",
-        "web development",
-        "mobile app development",
-        "UI UX design",
-        "AI solutions",
         "digital transformation",
         "custom software",
         "e-commerce development",
         "Solynx Innovations",
-        "IT company India"
+        "IT company India",
+        "software development company",
+        "web development",
+        "mobile app development",
+        "UI UX design",
+        "AI solutions"
       ]
     },
     "services.html": {
@@ -53,16 +53,16 @@
         "software services",
         "digital services company",
         "app development services",
+        "Solynx Innovations",
+        "IT company India",
+        "software development company",
+        "web development",
         "mobile app development",
         "UI UX design",
         "AI solutions",
         "digital transformation",
         "custom software",
-        "e-commerce development",
-        "Solynx Innovations",
-        "IT company India",
-        "software development company",
-        "web development"
+        "e-commerce development"
       ]
     },
     "solutions.html": {
@@ -73,6 +73,8 @@
         "digital solutions",
         "sector technology",
         "enterprise digital products",
+        "software development company",
+        "web development",
         "mobile app development",
         "UI UX design",
         "AI solutions",
@@ -80,9 +82,7 @@
         "custom software",
         "e-commerce development",
         "Solynx Innovations",
-        "IT company India",
-        "software development company",
-        "web development"
+        "IT company India"
       ]
     },
     "portfolio.html": {
@@ -113,6 +113,7 @@
         "React Node AWS",
         "AI ML stack",
         "DevOps tools",
+        "e-commerce development",
         "Solynx Innovations",
         "IT company India",
         "software development company",
@@ -121,8 +122,7 @@
         "UI UX design",
         "AI solutions",
         "digital transformation",
-        "custom software",
-        "e-commerce development"
+        "custom software"
       ]
     },
     "careers.html": {
@@ -173,6 +173,26 @@
         "project estimate",
         "software development quote",
         "app cost estimate",
+        "web development",
+        "mobile app development",
+        "UI UX design",
+        "AI solutions",
+        "digital transformation",
+        "custom software",
+        "e-commerce development",
+        "Solynx Innovations",
+        "IT company India",
+        "software development company"
+      ]
+    },
+    "web-development.html": {
+      "path": "/services/web-development",
+      "title": "Web Development Company | High-Performance Websites & Web Apps - Solynx",
+      "keywords": [
+        "web development company",
+        "website development",
+        "web app development",
+        "responsive websites",
         "Solynx Innovations",
         "IT company India",
         "software development company",
@@ -185,26 +205,6 @@
         "e-commerce development"
       ]
     },
-    "web-development.html": {
-      "path": "/services/web-development",
-      "title": "Web Development Company | High-Performance Websites & Web Apps - Solynx",
-      "keywords": [
-        "web development company",
-        "website development",
-        "web app development",
-        "responsive websites",
-        "custom software",
-        "e-commerce development",
-        "Solynx Innovations",
-        "IT company India",
-        "software development company",
-        "web development",
-        "mobile app development",
-        "UI UX design",
-        "AI solutions",
-        "digital transformation"
-      ]
-    },
     "mobile-development.html": {
       "path": "/services/mobile-app-development",
       "title": "Mobile App Development | iOS & Android Apps - Solynx",
@@ -213,6 +213,7 @@
         "iOS Android apps",
         "Flutter apps",
         "cross-platform apps",
+        "Solynx Innovations",
         "IT company India",
         "software development company",
         "web development",
@@ -220,8 +221,7 @@
         "AI solutions",
         "digital transformation",
         "custom software",
-        "e-commerce development",
-        "Solynx Innovations"
+        "e-commerce development"
       ]
     },
     "ui-ux.html": {
@@ -251,16 +251,16 @@
         "online store development",
         "Shopify custom",
         "headless commerce",
+        "Solynx Innovations",
+        "IT company India",
+        "software development company",
         "web development",
         "mobile app development",
         "UI UX design",
         "AI solutions",
         "digital transformation",
         "custom software",
-        "e-commerce development",
-        "Solynx Innovations",
-        "IT company India",
-        "software development company"
+        "e-commerce development"
       ]
     },
     "software-development.html": {
@@ -271,7 +271,6 @@
         "enterprise software",
         "internal tools",
         "platform engineering",
-        "custom software",
         "e-commerce development",
         "Solynx Innovations",
         "IT company India",
@@ -280,7 +279,8 @@
         "mobile app development",
         "UI UX design",
         "AI solutions",
-        "digital transformation"
+        "digital transformation",
+        "custom software"
       ]
     },
     "ai-solutions.html": {
@@ -291,15 +291,15 @@
         "LLM applications",
         "machine learning",
         "AI automation",
-        "software development company",
-        "web development",
-        "mobile app development",
-        "UI UX design",
         "digital transformation",
         "custom software",
         "e-commerce development",
         "Solynx Innovations",
-        "IT company India"
+        "IT company India",
+        "software development company",
+        "web development",
+        "mobile app development",
+        "UI UX design"
       ]
     },
     "digital-marketing.html": {
@@ -310,6 +310,7 @@
         "performance marketing",
         "growth marketing",
         "brand campaigns",
+        "Solynx Innovations",
         "IT company India",
         "software development company",
         "web development",
@@ -318,8 +319,7 @@
         "AI solutions",
         "digital transformation",
         "custom software",
-        "e-commerce development",
-        "Solynx Innovations"
+        "e-commerce development"
       ]
     },
     "seo.html": {
@@ -330,6 +330,8 @@
         "technical SEO",
         "organic search",
         "SEO company",
+        "UI UX design",
+        "AI solutions",
         "digital transformation",
         "custom software",
         "e-commerce development",
@@ -337,9 +339,7 @@
         "IT company India",
         "software development company",
         "web development",
-        "mobile app development",
-        "UI UX design",
-        "AI solutions"
+        "mobile app development"
       ]
     },
     "testing.html": {
@@ -350,6 +350,8 @@
         "QA automation",
         "quality engineering",
         "test automation",
+        "Solynx Innovations",
+        "IT company India",
         "software development company",
         "web development",
         "mobile app development",
@@ -357,9 +359,7 @@
         "AI solutions",
         "digital transformation",
         "custom software",
-        "e-commerce development",
-        "Solynx Innovations",
-        "IT company India"
+        "e-commerce development"
       ]
     },
     "data-analytics.html": {
@@ -388,16 +388,16 @@
       "keywords": [
         "LMS",
         "learning management system",
-        "custom software",
-        "e-commerce development",
-        "Solynx Innovations",
-        "IT company India",
         "software development company",
         "web development",
         "mobile app development",
         "UI UX design",
         "AI solutions",
-        "digital transformation"
+        "digital transformation",
+        "custom software",
+        "e-commerce development",
+        "Solynx Innovations",
+        "IT company India"
       ]
     },
     "project-hrms.html": {
@@ -406,24 +406,7 @@
       "keywords": [
         "HRMS",
         "human resource management",
-        "custom software",
-        "e-commerce development",
-        "Solynx Innovations",
-        "IT company India",
-        "software development company",
-        "web development",
-        "mobile app development",
         "UI UX design",
-        "AI solutions",
-        "digital transformation"
-      ]
-    },
-    "project-school.html": {
-      "path": "/portfolio/school-management",
-      "title": "School Management System Case Study | Solynx",
-      "keywords": [
-        "school management system",
-        "education ERP",
         "AI solutions",
         "digital transformation",
         "custom software",
@@ -432,8 +415,25 @@
         "IT company India",
         "software development company",
         "web development",
+        "mobile app development"
+      ]
+    },
+    "project-school.html": {
+      "path": "/portfolio/school-management",
+      "title": "School Management System Case Study | Solynx",
+      "keywords": [
+        "school management system",
+        "education ERP",
+        "web development",
         "mobile app development",
-        "UI UX design"
+        "UI UX design",
+        "AI solutions",
+        "digital transformation",
+        "custom software",
+        "e-commerce development",
+        "Solynx Innovations",
+        "IT company India",
+        "software development company"
       ]
     }
   }
